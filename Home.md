@@ -33,15 +33,15 @@ Matplotlib (for data visualization)
 git clone https://github.com/yourusername/disease-prediction.git
 cd disease-prediction
 
-********Install dependencies:********
+# ************Install dependencies:************
 
 pip install -r requirements.txt
 
-********Run the application:********
+# **************Run the application:**************
 
 python main.py
 
-Usage
+# ****************** Usage******************
 
 Open the application.
 
@@ -55,10 +55,10 @@ Contributing
 
 Contributions are welcome! Feel free to fork this repository and submit pull requests.
 
-License
+# ******************* License*******************
 
 This project is open-source and available under the MIT License.
 
-Author
+# ****************** Author******************
 
 Developed by Kabilan.
