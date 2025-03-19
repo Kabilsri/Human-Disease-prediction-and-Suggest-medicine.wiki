@@ -30,8 +30,7 @@ Matplotlib (for data visualization)
 
 ********Clone the repository:********
 
-git clone https://github.com/yourusername/disease-prediction.git
-cd disease-prediction
+git clone (https://github.com/Kabilsri/Human-Disease-prediction-and-Suggest-medicine.wiki.git)
 
 # ************Install dependencies:************
 
